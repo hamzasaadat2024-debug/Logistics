@@ -1,0 +1,67 @@
+export const footprintData = [
+  {
+    id: "kabul",
+    number: "01",
+    name: "Kabul",
+    status: "Operational Hub",
+    description:
+      "Central operational hub supporting field coordination and regional delivery.",
+    color: "#f29a34",
+    x: "60%",
+    y: "55%",
+    labelX: "61%",
+    labelY: "51%",
+  },
+  {
+    id: "balkh",
+    number: "02",
+    name: "Balkh",
+    status: "Active Region",
+    description:
+      "Northern operational reach supporting coordination and implementation.",
+    color: "#0891b2",
+    x: "44%",
+    y: "39%",
+    labelX: "45%",
+    labelY: "35%",
+  },
+  {
+    id: "herat",
+    number: "03",
+    name: "Herat",
+    status: "Active Region",
+    description:
+      "Western regional activity supporting logistics and advisory delivery.",
+    color: "#0891b2",
+    x: "17%",
+    y: "52%",
+    labelX: "18%",
+    labelY: "48%",
+  },
+  {
+    id: "nangarhar",
+    number: "04",
+    name: "Nangarhar",
+    status: "Active Region",
+    description:
+      "Eastern operational coverage supporting province-level execution.",
+    color: "#14b8a6",
+    x: "72%",
+    y: "61%",
+    labelX: "74%",
+    labelY: "57%",
+  },
+  {
+    id: "badakhshan",
+    number: "05",
+    name: "Badakhshan",
+    status: "Active Region",
+    description:
+      "Northeastern regional activity extending highland coverage.",
+    color: "#0891b2",
+    x: "77%",
+    y: "30%",
+    labelX: "78%",
+    labelY: "26%",
+  },
+];

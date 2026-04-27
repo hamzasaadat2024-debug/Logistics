@@ -1,0 +1,29 @@
+.testimonial-marquee {
+  animation: testimonialMarquee 18s ease-in-out infinite;
+}
+
+.testimonial-marquee:hover {
+  animation-play-state: paused;
+}
+
+@keyframes testimonialMarquee {
+  0% {
+    transform: translateX(0);
+  }
+
+  25% {
+    transform: translateX(-392px);
+  }
+
+  50% {
+    transform: translateX(-392px);
+  }
+
+  75% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(0);
+  }
+}
