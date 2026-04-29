@@ -18,7 +18,7 @@ const WhyWorkSection = () => {
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 gap-4 lg:grid-cols-[1.08fr_0.92fr] lg:gap-5">
+        <div className="grid grid-cols-1 items-stretch gap-4 lg:grid-cols-[1.08fr_0.92fr] lg:gap-5">
           {/* Left Side */}
           <div>
             <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
@@ -91,14 +91,15 @@ const WhyWorkSection = () => {
             </div>
           </div>
 
-          {/* Right Side */}
-          <div className="overflow-hidden rounded-[8px] shadow-[0_8px_20px_rgba(0,0,0,0.08)] lg:h-full">
-            <img
-              src={workerImage}
-              alt="Abargaam field and logistics professional"
-              className="h-[420px] w-full object-cover sm:h-[500px] lg:h-full"
-            />
-          </div>
+         
+{/* Right Side */}
+<div className="relative h-[420px] overflow-hidden rounded-[8px] shadow-[0_8px_20px_rgba(0,0,0,0.08)] sm:h-[500px] lg:h-auto lg:min-h-0">
+  <img
+    src={workerImage}
+    alt="Abargaam field and logistics professional"
+    className="h-full w-full object-cover lg:absolute lg:inset-0"
+  />
+</div>
         </div>
       </div>
     </section>
